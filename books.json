@@ -1,0 +1,20 @@
+[
+    {
+        "id": "B101",
+        "title": "python",
+        "author": "john",
+        "issued": false
+    },
+    {
+        "id": "B102",
+        "title": "data structure",
+        "author": "allen",
+        "issued": false
+    },
+    {
+        "id": "B103",
+        "title": "Java",
+        "author": "james",
+        "issued": false
+    }
+]
